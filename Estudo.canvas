@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"d6dcd97a4f193a39","type":"text","text":"Computação Quântica (Introdução)","x":315,"y":172,"width":250,"height":60,"color":"6"},
+		{"id":"33eb76983c25a57c","type":"text","text":"IA e Aprendizado de Máquina","x":130,"y":260,"width":250,"height":60,"color":"6"},
+		{"id":"11dbdcc97d99c0be","type":"text","text":"Planejamentos de Carreira","x":5,"y":700,"width":250,"height":60,"color":"5"},
+		{"id":"4ef0f517972512d1","type":"text","text":"Planejamento de Vida","x":5,"y":560,"width":250,"height":60,"color":"5"},
+		{"id":"b16868f2793c8049","type":"text","text":"Formação Multidisciplinar","x":-750,"y":560,"width":250,"height":60,"color":"3"},
+		{"id":"0fa50ff742737582","type":"text","text":"Administração","x":-1060,"y":730,"width":250,"height":60,"color":"3"},
+		{"id":"ffd552d7e2b51e38","type":"text","text":"Logística","x":-750,"y":730,"width":250,"height":60,"color":"3"},
+		{"id":"920efc973b00dea9","type":"text","text":"Utilização Geral","x":-370,"y":560,"width":250,"height":60,"color":"2"},
+		{"id":"9f204de533334d78","type":"text","text":"Pacote Office","x":-370,"y":700,"width":250,"height":60,"color":"2"},
+		{"id":"8f3f9153d718eb01","type":"file","file":"Áreas de Estudo/Engenharia de Software.md","x":-1060,"y":-1120,"width":400,"height":400,"color":"6"},
+		{"id":"d048b109408f9477","type":"text","text":"Linguagens de Programação","x":-50,"y":-140,"width":250,"height":60,"color":"6"},
+		{"id":"22182b87ad570e10","type":"file","file":"Áreas de Estudo/Bancos de Dados.md","x":-599,"y":-1120,"width":400,"height":400,"color":"6"},
+		{"id":"85fbdf0cb83c300c","type":"file","file":"Áreas de Estudo/Sistemas Operacionais.md","x":-1060,"y":-640,"width":400,"height":400,"color":"6"},
+		{"id":"3c511ee9f72e007e","type":"file","file":"Áreas de Estudo/Fundamentos da Computação.md","x":-1060,"y":-168,"width":400,"height":400,"color":"6"},
+		{"id":"7a56dece24ef47b9","type":"text","text":"Computação","x":-524,"y":-640,"width":250,"height":60,"color":"6"},
+		{"id":"af93ed5010996d1a","type":"file","file":"Áreas de Estudo/Sistemas Embarcados.md","x":-145,"y":-1120,"width":400,"height":400,"color":"6"},
+		{"id":"ef21cc8ee2b22689","type":"file","file":"Áreas de Estudo/Redes de Computadores.md","x":315,"y":-1120,"width":400,"height":400,"color":"6"},
+		{"id":"59dd5a8ec177204a","type":"file","file":"Áreas de Estudo/Internet of Things (IoT).md","x":315,"y":-640,"width":400,"height":400,"color":"6"},
+		{"id":"3fc3e188daeee692","type":"text","text":"Domínio de utilização de SO: Windows","x":-724,"y":410,"width":250,"height":60,"color":"6"},
+		{"id":"c878a380395a38f8","type":"text","text":"Computação Gráfica e Multimídia","x":380,"y":410,"width":250,"height":60,"color":"6"},
+		{"id":"7af405176745f542","type":"text","text":"Visão computacional, VR e AR","x":-210,"y":410,"width":250,"height":60,"color":"6"}
+	],
+	"edges":[
+		{"id":"e23ff1e7747f0f38","fromNode":"11dbdcc97d99c0be","fromSide":"top","toNode":"4ef0f517972512d1","toSide":"bottom"},
+		{"id":"c8ac9c6d9af24f66","fromNode":"0fa50ff742737582","fromSide":"top","toNode":"b16868f2793c8049","toSide":"bottom"}
+	]
+}

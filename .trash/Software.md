@@ -1,0 +1,1 @@
+Softare é uma área de [[Computação]]
