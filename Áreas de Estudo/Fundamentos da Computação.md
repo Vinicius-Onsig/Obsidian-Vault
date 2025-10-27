@@ -85,35 +85,91 @@ Os Fundamentos da Computação são a base teórica e prática sobre a qual toda
 
 ---
 
-## 🔹 Domínio Básico
-- [[Lógica de programação]]
-- [[Estruturas condicionais e de repetição]]
-- [[Funções e modularização]]
-- [[Variáveis]], [[tipos de dados]] e [[operadores]]
-- [[Vetores]] e [[matrizes]]
-- [[Introdução a algoritmos]] (busca e ordenação simples)
-- [[Introdução a estruturas de dados]] ([[listas]], [[pilhas]] e [[filas]])
+
+## 🔹 Domínio Básico — Princípios e Representações
+
+1. **[[História e Evolução dos Computadores]]**  
+   - [[Primeiras máquinas mecânicas e eletrônicas]]  
+   - [[Gerações de computadores]] (transistores, circuitos integrados, microprocessadores)
+
+2. **[[Sistemas de Numeração e Representação de Dados]]**  
+   - [[Bases numéricas]]: [[Binária]], [[Octal]], [[Decimal]], [[Hexadecimal]]  
+   - [[Representação de inteiros]] (complemento de 2) e [[Ponto flutuante (IEEE 754)]]
+
+3. **[[Lógica Booleana e Álgebra Booleana]]**  
+   - [[Portas lógicas]] (AND, OR, NOT, NAND, NOR, XOR)  
+   - [[Simplificação de expressões]]: [[Mapas de Karnaugh]], [[Teorema de De Morgan]]
+
+4. **[[Circuitos Digitais Básicos]]**  
+   - [[Flip‑flops]] e armazenagem de 1 bit (SR, D, JK)  
+   - [[Latches, registradores e contadores]]  
+   - [[Multiplexadores e decodificadores]]
+
+5. **[[Arquitetura de von Neumann]]**  
+   - [[CPU, memória e barramento]]  
+   - [[Ciclo de busca‑decodifica‑executa]]
 
 ---
 
-## 🔸 Domínio Intermediário
-- [[Análise de complexidade]] (notação [[Big O]])
-- [[Estruturas de dados]] mais complexas ([[árvores]], [[grafos]], [[heaps]])
-- [[Algoritmos de ordenação e busca avançados]] ([[quick sort]], [[merge sort]], [[BFS]], [[DFS]])
-- [[Paradigmas de programação]] ([[OO]], [[funcional]], [[recursivo]])
-- [[Manipulação de ponteiros]] (em [[C]])
-- [[Algoritmos recursivos]]
-- [[Testes de desempenho]]
+## 🔸 Domínio Intermediário — Organização e Lógica de Computadores
+
+1. **[[Organização de Computadores]]**  
+   - [[Unidade de Controle]] e [[Unidade Lógica–Aritmética (ULA)]]  
+   - [[Hierarquia de memória]] (registradores, cache, RAM, disco)
+
+2. **[[Linguagens de Baixo Nível e Assembly]]**  
+   - [[Instruções básicas]], [[Registradores]] e [[Modos de endereçamento]]  
+   - [[Programas em Assembly]] (x86 ou ARM)
+
+3. **[[Sistemas Operacionais (Visão Conceitual)]]**  
+   - [[Gerenciamento de processos e threads]]  
+   - [[Gestão de memória]] (paginação, segmentação)  
+   - [[Sistemas de arquivos e I/O]]
+
+4. **[[Estruturas de Dados e Algoritmos Introdutórios]]**  
+   - [[Vetores]], [[Listas]], [[Pilhas]] e [[Filas]]  
+   - [[Busca binária]] e [[Algoritmos de ordenação básicos]] (bubble, insertion sort)
+
+5. **[[Paradigmas de Programação]]**  
+   - [[Imperativo]], [[Declarativo]], [[Orientado a Objetos]] e [[Funcional]]  
+   - [[Compilação vs Interpretação]]
 
 ---
 
-## 🔺 Domínio Avançado
-- [[Teoria da Computação]] ([[Máquinas de Turing]], [[autômatos]])
-- [[Compiladores]] e [[Interpretadores]] (princípios básicos)
-- [[Projeto de algoritmos]] ([[dividir para conquistar]], [[programação dinâmica]], [[algoritmos gulosos]])
-- [[Provas de corretude de algoritmos]]
-- [[Modelagem matemática de algoritmos]]
-- [[Paradigmas declarativos e lógicos]] ([[Prolog]])
+## 🔺 Domínio Avançado — Teoria da Computação e Modelos Formais
+
+1. **[[Teoria da Computação]]**  
+   - [[Máquinas de Turing]] e [[Decidibilidade]]  
+   - [[Complexidade computacional]] (P, NP, NP‑completo)
+
+2. **[[Autômatos e Linguagens Formais]]**  
+   - [[DFA]] e [[NFA]]  
+   - [[Expressões regulares]]  
+   - [[Gramáticas livres de contexto]] e [[Parsing]]
+
+3. **[[Arquiteturas Avançadas de Processadores]]**  
+   - [[Pipeline]] e [[Execução fora de ordem]]  
+   - [[Superscalar]] e [[VLIW]]  
+   - [[Arquiteturas multicore]]
+
+4. **[[Métodos Formais e Verificação]]**  
+   - [[Lógica proposicional]] e [[Lógica temporal]]  
+   - [[Model checking]] e [[Provas de corretude]]
+
+5. **[[Computação Paralela e Distribuída (Teoria)]]**  
+   - [[Modelos de memória compartilhada vs distribuída]]  
+   - [[Sincronização]] e [[Deadlock]]  
+   - [[Algoritmos básicos de paralelismo]]
+
+---
+
+## 🌐 Tendências e Tecnologias Emergentes
+
+- **[[Computação Neuromórfica]]**  
+- **[[Computação Quântica (modelos teóricos)]]**  
+- **[[Edge Computing]]**  
+- **[[Sistemas Autônomos e IoT]]**  
+- **[[Métodos Formais com Suporte de IA]]**
 
 ---
 

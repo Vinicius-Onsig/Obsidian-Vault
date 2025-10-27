@@ -5,6 +5,7 @@
     "tags": "tags",
     "Profissões": "multitext",
     "Linguagens": "multitext",
-    "Tipo": "multitext"
+    "Tipo": "multitext",
+    "Data de Alteração": "date"
   }
 }

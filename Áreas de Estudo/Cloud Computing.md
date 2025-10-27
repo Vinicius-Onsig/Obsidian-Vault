@@ -1,7 +1,7 @@
 # ☁️ Computação em Nuvem (Cloud Computing)
 
 ## 📌 Tipo da Área
-**Tipo:** [[Software]] / [[Infraestrutura]] / [[Plataforma]]  
+**Tipo:** [[Software]] / [[Infraestrutura]] / [[Plataforma]]
 Computação em nuvem é o fornecimento de serviços de computação (servidores, armazenamento, redes, bancos de dados, software, analytics etc.) por meio da internet. É essencial para aplicações modernas e escaláveis, permitindo flexibilidade, elasticidade e disponibilidade sob demanda.
 
 ---
@@ -25,9 +25,9 @@ Computação em nuvem é o fornecimento de serviços de computação (servidores
 ---
 
 ## 🔒 Dificuldade de Aprendizado
-| Nível        | Descrição |
+| Nível| Descrição |
 |--------------|-----------|
-| **Básico**   | Média — Envolve vários conceitos novos (IaaS, PaaS, SaaS, billing, regiões, etc.) |
+| **Básico** | Média — Envolve vários conceitos novos (IaaS, PaaS, SaaS, billing, regiões, etc.) |
 | **Intermediário** | Alta — Exige domínio de serviços específicos, redes, permissões e automação |
 | **Avançado** | Muito Alta — Exige conhecimento profundo de arquitetura, segurança, alta disponibilidade e custos |
 
@@ -52,41 +52,112 @@ Computação em nuvem é o fornecimento de serviços de computação (servidores
 ---
 
 ## ⏱️ Tempo de Dedicação
-| Nível        | Tempo Médio |
+| Nível| Tempo Médio |
 |--------------|-------------|
-| **Básico**   | 1 a 2 meses com prática em uma nuvem (ex: AWS Free Tier) |
+| **Básico** | 1 a 2 meses com prática em uma nuvem (ex: AWS Free Tier) |
 | **Intermediário** | 4 a 6 meses com deploys reais, redes, permissões, segurança e scripts |
 | **Avançado** | 1 a 2 anos com foco em arquitetura, desempenho, automação e operações seguras |
 
 ---
 
-## 🔹 Domínio Básico
-- [[Conceitos: IaaS, PaaS, SaaS]]
-- [[Serviços básicos: VM, armazenamento, banco de dados gerenciado]]
-- [[Criar e acessar instâncias virtuais]]
-- [[Introdução ao S3, RDS, IAM (permissões)]]
-- [[Deploy de aplicação simples na nuvem]]
+## 🔹 Domínio Básico — Fundamentos e Serviços Essenciais
+
+1. **[[Conceitos Fundamentais de Computação em Nuvem]]**  
+   - [[O que é computação em nuvem]]  
+   - [[Modelos de serviço]]: [[IaaS]], [[PaaS]], [[SaaS]]  
+   - [[Modelos de implantação]]: [[Pública]], [[Privada]], [[Híbrida]], [[Multicloud]]  
+   - [[Benefícios da nuvem]]: [[escalabilidade]], [[elasticidade]], [[pagamento sob demanda]]
+
+2. **[[Provedores de Nuvem Mais Utilizados]]**  
+   - [[AWS]], [[Microsoft Azure]], [[Google Cloud Platform (GCP)]]  
+   - [[Visão geral dos serviços de cada provedor]]  
+   - [[Free tiers e criação de conta para testes]]
+
+3. **[[Serviços de Computação em Nuvem]]**  
+   - [[Máquinas virtuais]]: [[EC2 (AWS)]], [[Compute Engine (GCP)]], [[Azure VM]]  
+   - [[Auto Scaling]] e [[Load Balancers]]  
+   - [[Containers na nuvem]]: [[ECS]], [[GKE]], [[Azure Container Instances]]
+
+4. **[[Armazenamento e Bancos de Dados na Nuvem]]**  
+   - [[Armazenamento de objetos]]: [[S3]], [[Azure Blob]], [[GCS]]  
+   - [[Sistemas de arquivos gerenciados]]: [[EFS]], [[Azure Files]]  
+   - [[Bancos de dados gerenciados]]: [[RDS]], [[Azure SQL]], [[Cloud SQL]]
+
+5. **[[Redes e Segurança (Básico)]]**  
+   - [[VPC (Virtual Private Cloud)]]  
+   - [[Sub-redes]], [[gateways]], [[grupos de segurança]]  
+   - [[IAM (Identity and Access Management)]] básico
 
 ---
 
-## 🔸 Domínio Intermediário
-- [[VPCs e redes privadas/seguras]]
-- [Load balancers e auto-scaling]
-- [[Infraestrutura como código (Terraform ou CloudFormation)]]
-- [[Monitoramento e logging (CloudWatch, Stackdriver)]]
-- [[Backup, snapshots e replicação]]
-- [[Aplicações serverless (Lambda, Azure Functions)]]
+## 🔸 Domínio Intermediário — Arquitetura e Automação
+
+1. **[[Arquitetura de Aplicações em Nuvem]]**  
+   - [[Design de aplicações escaláveis e resilientes]]  
+   - [[Alta disponibilidade e multirregionalização]]  
+   - [[Computação serverless]]: [[AWS Lambda]], [[Azure Functions]], [[Cloud Functions]]
+
+2. **[[Gerenciamento de Infraestrutura]]**  
+   - [[CloudFormation (AWS)]], [[ARM Templates (Azure)]], [[Deployment Manager (GCP)]]  
+   - [[Terraform]]: [[Infrastructure as Code (IaC)]]  
+   - [[Versionamento e modularização de infraestrutura]]
+
+3. **[[Contêineres e Orquestração]]**  
+   - [[Docker: criação e deploy de containers]]  
+   - [[Kubernetes]]: [[pods]], [[deployments]], [[services]]  
+   - [[Serviços gerenciados]]: [[EKS]], [[AKS]], [[GKE]]
+
+4. **[[Monitoramento e Logging]]**  
+   - [[CloudWatch (AWS)]], [[Azure Monitor]], [[Google Operations (ex-Stackdriver)]]  
+   - [[Métricas customizadas]], [[logs centralizados]], [[alertas]], [[dashboards]]
+
+5. **[[Redes e Segurança (Intermediário)]]**  
+   - [[Balanceadores de carga]]: [[ALB]], [[NLB]]  
+   - [[API Gateways]], [[VPNs]]  
+   - [[IAM avançado]]: [[roles]], [[políticas]], [[permissões granulares]]  
+   - [[Criptografia em repouso e em trânsito]]
 
 ---
 
-## 🔺 Domínio Avançado
-- [[Arquiteturas escaláveis e distribuídas]]
-- [[Gerenciamento de custos e otimização de billing]]
-- [[Políticas de segurança (IAM, roles, compliance)]]
-- [[Disaster recovery e alta disponibilidade]]
-- [[Multicloud e integração entre nuvens]]
-- [[Containers em nuvem (EKS, GKE, AKS)]]
-- [[Observabilidade completa (tracing, métricas, alertas)]]
+## 🔺 Domínio Avançado — Escalabilidade, DevOps e Governança
+
+1. **[[Arquiteturas Avançadas em Nuvem]]**  
+   - [[Event-driven architecture]] e [[microserviços]]  
+   - [[Arquiteturas desacopladas]]: [[SNS/SQS]], [[Pub/Sub]], [[Event Grid]]  
+   - [[Aplicações distribuídas com tolerância a falhas]]
+
+2. **[[DevOps na Nuvem]]**  
+   - [[CI/CD pipelines]]: [[CodePipeline]], [[Azure DevOps]], [[Cloud Build]]  
+   - [[Deploy contínuo com containers]]  
+   - [[Gerenciamento de secrets]]: [[Secrets Manager]], [[Key Vault]]
+
+3. **[[Big Data e Processamento de Dados em Nuvem]]**  
+   - [[Data Lakes]] e [[Data Warehouses]]: [[Redshift]], [[BigQuery]], [[Synapse Analytics]]  
+   - [[Processamento em lote e streaming]]: [[EMR]], [[Dataflow]], [[Databricks]]  
+   - Integração com [[Apache Airflow]], [[Apache Beam]]
+
+4. **[[Alta Disponibilidade e Recuperação de Desastres]]**  
+   - [[Multi-AZ e Multi-Region]]  
+   - [[Backups automatizados]], [[snapshots]], [[RTO]], [[RPO]]  
+   - [[Estratégias de recuperação e testes]]
+
+5. **[[Segurança e Conformidade (Avançado)]]**  
+   - [[Firewall e políticas de segurança personalizadas]]  
+   - [[Auditoria]], [[log de acesso]], [[compliance]]  
+   - [[Certificações e regulamentações]]: [[ISO]], [[SOC 2]], [[PCI-DSS]], [[LGPD]], [[GDPR]]
+
+---
+
+## 🌐 Tendências e Tecnologias Emergentes
+
+- **[[Edge Computing]]**: [[Cloudflare Workers]], [[AWS Greengrass]]  
+- **[[Cloud-Native Development]]**: [[12-Factor Apps]], [[microserviços]]  
+- **[[Serverless Frameworks]]** e [[Functions as a Service (FaaS)]]  
+- **[[Multicloud e Ambientes Híbridos]]**: [[Anthos (GCP)]], [[Azure Arc]]  
+- **[[FinOps]]**: [[gestão financeira na nuvem]]  
+- **[[Confidential Computing]]** e [[zero-trust security]]  
+- **[[Sustentabilidade na Nuvem]]**: [[Green Cloud Computing]]
+
 
 ---
 

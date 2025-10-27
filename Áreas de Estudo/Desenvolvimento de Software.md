@@ -9,7 +9,7 @@ Desenvolvimento de Software é a prática de criar aplicações e sistemas digit
 ## 👨‍💻 Profissões Relacionadas
 - [[Desenvolvedor Backend]]
 - [[Desenvolvedor Frontend]]
-- [[Desenvolvedor Full Stack]]
+- [[Profissões/Desenvolvedor Fullstack]]
 - [[Engenheiro de Software]]
 - [[Engenheiro Mobile]]
 - [[Desenvolvedor de APIs]]
@@ -66,38 +66,96 @@ Desenvolvimento de Software é a prática de criar aplicações e sistemas digit
 
 ---
 
-## 🔹 Domínio Básico
-- [[Lógica de programação e estruturas de dados simples]]
-- Sintaxe da linguagem escolhida (ex: [[Python]], [[JavaScript]])
-- [[Boas práticas de escrita de código (limpo e legível)]]
-- [[Controle de versão com Git]]
-- [[Programação orientada a objetos]]
-- [[Manipulação de arquivos, entrada/saída e estruturas de controle]]
-- [[Desenvolvimento de pequenos scripts e aplicações simples]]
+## 🔹 Domínio Básico — Fundamentos e Práticas Essenciais
+
+### 1. Ciclo de Vida de Software
+- [[Modelos de Processo]]: [[Modelo Cascata (Waterfall)]], [[Modelo Iterativo]], [[Metodologias Ágeis (Agile)]]  
+- [[Atividades Principais]]: [[Requisitos]], [[Projeto de Software]], [[Implementação]], [[Teste de Software]], [[Manutenção]]
+
+### 2. Controle de Versão
+- [[Git]]: [[Commit]], [[Branching]], [[Merge]]  
+- [[Plataformas]]: [[GitHub]], [[GitLab]], [[Bitbucket]]
+
+### 3. Princípios de Codificação
+- [[Clean Code]]  
+- [[Princípios SOLID]]  
+- [[DRY]] e [[KISS]]
+
+### 4. Padrões de Projeto
+- [[Criacionais]]: [[Factory Method]], [[Singleton]]  
+- [[Estruturais]]: [[Adapter]], [[Facade]]  
+- [[Comportamentais]]: [[Observer]], [[Strategy]]
+
+### 5. Testes de Software
+- [[Testes Unitários]]: [[JUnit]], [[pytest]]  
+- [[Testes de Integração]]  
+- [[TDD]] (Test‑Driven Development)
 
 ---
 
-## 🔸 Domínio Intermediário
-- [[Estruturas de dados complexas (listas ligadas, árvores, filas)]]
-- [[Design de APIs RESTful]]
-- [[Integração com bancos de dados (SQL e NoSQL)]]
-- [[Testes automatizados (unitários e integração)]]
-- [[Padrões de projeto]] (ex: [[Singleton]], [[Factory]], [[Observer]])
-- [[Arquitetura em camadas]] ([[MVC]], [[MVVM]])
-- [[Deploy em servidores locais e nuvem]]
-- [[Práticas ágeis e versionamento em equipe]]
+## 🔸 Domínio Intermediário — Arquitetura e Qualidade
+
+### 1. Arquiteturas de Aplicações
+- [[MVC]], [[MVVM]]  
+- [[Microserviços]] vs. [[Monolito]]  
+- [[Clean Architecture]] / [[Hexagonal Architecture]]
+
+### 2. Integração Contínua & Entrega Contínua
+- [[CI]]: [[Jenkins]], [[GitHub Actions]], [[GitLab CI]]  
+- [[CD]]: [[ArgoCD]], [[Spinnaker]]
+
+### 3. Gerenciamento de Dependências
+- [[Maven]], [[Gradle]], [[npm]] / [[Yarn]]  
+- [[Versionamento Semântico]]
+
+### 4. Qualidade de Código e Revisão
+- [[Code Review]]  
+- [[Análise Estática]]: [[SonarQube]]  
+- [[Linters]]: [[ESLint]], [[Pylint]], [[StyleCop]]
+
+### 5. Segurança em Desenvolvimento
+- [[OWASP Top 10]]  
+- [[Secure Coding Practices]]  
+- [[Ferramentas de SAST]]: [[Snyk]], [[Checkmarx]]
 
 ---
 
-## 🔺 Domínio Avançado
-- [[Arquitetura escalável e orientada a eventos ou microserviços]]
-- [[Otimização de código e desempenho]]
-- [[Engenharia de software com foco em qualidade contínua]]
-- [[Desenvolvimento seguro (DevSecOps)]]
-- [[Integração contínua e entrega contínua (CI/CD)]]
-- [[Monitoramento e logs em produção]]
-- [[Refatoração de sistemas legados]]
-- [[Liderança técnica e revisão de código]]
+## 🔺 Domínio Avançado — Escalabilidade, DevOps e Observabilidade
+
+### 1. Escalabilidade e Performance
+- [[Load Balancing]]  
+- [[Caching]]: [[Redis]], [[Memcached]]  
+- [[Profiling]] e [[Performance Tuning]]
+
+### 2. DevOps e Automação
+- [[IaC]]: [[Terraform]], [[Ansible]]  
+- [[Pipelines Automáticos]]  
+- [[ChatOps]]: [[Slack]], [[Teams]] integrações
+
+### 3. Observabilidade
+- [[Logging]]: [[ELK Stack]]  
+- [[Métricas]]: [[Prometheus]], [[Grafana]]  
+- [[Tracing Distribuído]]: [[OpenTelemetry]]
+
+### 4. Arquiteturas Serverless e Event-Driven
+- [[Serverless]]: [[AWS Lambda]], [[Azure Functions]]  
+- [[Event-Driven]]: [[Kafka]], [[RabbitMQ]], [[AWS SNS/SQS]]
+
+### 5. Governança e Métricas
+- [[DORA Metrics]]  
+- [[Lead Time]], [[Deployment Frequency]], [[MTTR]]  
+- [[Compliance]] e [[Políticas de TI]]
+
+---
+
+## 🌐 Tendências e Tecnologias Emergentes
+
+- **Desenvolvimento [[Low‑Code]] / [[No‑Code]]**  
+- **[[GitOps]]**  
+- **[[Edge & IoT Development]]**  
+- **[[Micro‑Frontends]]**  
+- **[[AI‑Assisted Development]]** (ex: [[GitHub Copilot]])  
+- **[[Sustainability Engineering]]**  
 
 ---
 
@@ -113,7 +171,7 @@ Desenvolvimento de Software é a prática de criar aplicações e sistemas digit
 - [[Testes e qualidade de software]]
 
 ### Profissões Associadas:
-- [[Desenvolvedor Frontend]]/[[Desenvolvedor Backend|Backend]]/[[Desenvolvedor Full Stack|Full Stack]]
+- [[Desenvolvedor Frontend]]/[[Desenvolvedor Backend|Backend]]/[[Profissões/Desenvolvedor Fullstack|Full Stack]]
 - [[Engenheiro de Software Sênior]]
 - [[Arquiteto de Software]]
 - [[Engenheiro de Qualidade]]

@@ -63,38 +63,88 @@ IA e Aprendizado de Máquina envolvem o desenvolvimento de algoritmos e sistemas
 
 ---
 
-## 🔹 Domínio Básico
-- [[O que é IA, ML e suas diferenças]]
-- [[Tipos de aprendizado: supervisionado, não supervisionado, por reforço]]
-- [[Regressão linear e logística]]
-- [[Classificação (KNN, Árvores de Decisão)]]
-- [[Métricas: acurácia, precisão, recall, F1-score]]
-- [[Overfitting e underfitting]]
-- [[Uso de Scikit-learn e pandas para protótipos]]
+
+## 🔹 Domínio Básico — Fundamentos e Preparação
+
+1. **[[O que é IA vs ML]]**  
+2. **[[Matemática para ML]]**  
+   - [[Álgebra Linear]]  
+   - [[Cálculo Diferencial e Integral]]  
+   - [[Probabilidade e Estatística]]  
+3. **[[Programação em Python]]**  
+   - [[NumPy]]  
+   - [[pandas]]  
+   - [[Ambientes Jupyter Notebook]]  
+4. **[[Pré‑processamento de Dados]]**  
+   - [[Limpeza de Dados]]  
+   - [[Tratamento de Missing Values]]  
+   - [[Feature Scaling]]: [[Normalização]], [[Padronização]]  
+5. **[[Visualização de Dados]]**  
+   - [[Matplotlib Básico]]  
+   - [[Seaborn Introdução]]  
 
 ---
 
-## 🔸 Domínio Intermediário
-- [[Engenharia de atributos (feature engineering)]]
-- [[Redução de dimensionalidade (PCA, t-SNE)]]
-- [[Clustering (K-means, DBSCAN)]]
-- [[Redes neurais artificiais básicas]]
-- [[Conjuntos (bagging, boosting, random forests)]]
-- [[Introdução ao TensorFlow e PyTorch]]
-- [[MLOps básico e pipelines de ML]]
-- [[Validação cruzada e tuning de hiperparâmetros]]
+## 🔸 Domínio Intermediário — Algoritmos Clássicos e Frameworks
+
+1. **[[Algoritmos Supervisionados]]**  
+   - [[Regressão Linear]]  
+   - [[Regressão Logística]]  
+   - [[K‑Nearest Neighbors (KNN)]]  
+   - [[Árvores de Decisão]] e [[Random Forest]]  
+2. **[[Algoritmos Não Supervisionados]]**  
+   - [[K‑Means]]  
+   - [[DBSCAN]]  
+   - [[PCA (Análise de Componentes Principais)]]  
+3. **[[Modelagem Probabilística]]**  
+   - [[Naive Bayes]]  
+   - [[Modelos Gaussianos]]  
+4. **[[Deep Learning Básico]]**  
+   - [[Perceptron Multicamadas (MLP)]]  
+   - [[TensorFlow Introduction]]  
+   - [[PyTorch Introduction]]  
+5. **[[Avaliação de Modelos]]**  
+   - [[Train/Test Split]]  
+   - [[Cross‑Validation]]  
+   - [[Métricas de Classificação]]: [[Acurácia]], [[Precision]], [[Recall]], [[F1‑Score]]  
+   - [[Métricas de Regressão]]: [[MAE]], [[MSE]], [[RMSE]]  
 
 ---
 
-## 🔺 Domínio Avançado
-- [[Deep Learning com redes convolucionais (CNNs), recorrentes (RNNs, LSTMs) e transformers]]
-- [[Processamento de linguagem natural (NLP)]]
-- [[Geração de linguagem (LLMs), embeddings e fine-tuning]]
-- [[Visão computacional (deteção de objetos, segmentação)]]
-- [[Reinforcement Learning (Q-Learning, DDPG)]]
-- [[Infraestrutura para treino de modelos em larga escala (GPUs, TPUs)]]
-- [[Ética em IA, viés algorítmico e explicabilidade (XAI)]]
-- [[MLOps completo (CI/CD para modelos, monitoramento, rollback)]]
+## 🔺 Domínio Avançado — Deep Learning, MLOps e Aplicações
+
+1. **[[Redes Convolucionais (CNN)]]**  
+   - [[Arquiteturas Clássicas]]: [[LeNet]], [[AlexNet]], [[ResNet]]  
+   - [[Transfer Learning]]  
+2. **[[Redes Recorrentes (RNN) e Transformers]]**  
+   - [[LSTM]] e [[GRU]]  
+   - [[Attention Mechanism]]  
+   - [[Transformers]]: [[BERT]], [[GPT]]  
+3. **[[Machine Learning Interpretável (XAI)]]**  
+   - [[SHAP]]  
+   - [[LIME]]  
+   - [[Feature Importance]]  
+4. **[[MLOps e Deploy de Modelos]]**  
+   - [[Docker para ML]]  
+   - [[TensorFlow Serving]] / [[TorchServe]]  
+   - [[MLflow]]  
+   - [[CI/CD para Modelos]]  
+5. **[[Reforço e Aprendizado por Reforço]]**  
+   - [[Q‑Learning]]  
+   - [[Deep Q‑Networks (DQN)]]  
+   - [[Policy Gradients]]  
+
+---
+
+## 🌐 Tendências e Tecnologias Emergentes
+
+- **[[Aprendizado Federado]]**  
+- **[[AutoML]]**: [[AutoKeras]], [[TPOT]]  
+- **[[IA Generativa]]**: [[GANs]], [[VAEs]]  
+- **[[Causal ML]]**  
+- **[[Graph Neural Networks (GNN)]]**  
+- **[[TinyML]]** para dispositivos embarcados  
+
 
 ---
 

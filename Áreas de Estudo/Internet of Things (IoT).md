@@ -64,35 +64,98 @@ A área de IoT conecta dispositivos físicos à internet, permitindo monitoramen
 
 ---
 
-## 🔹 Domínio Básico
-- [[O que é IoT e suas aplicações]]
-- [[Programação básica com ESP32 ou Arduino]]
-- [[Leitura de sensores e controle de atuadores]]
-- [[Comunicação serial e digital]]
-- [[Envio de dados para um servidor ou dashboard local]]
-- [[Noções de MQTT e conectividade Wi-Fi]]
+
+## 🔹 Domínio Básico — Fundamentos e Dispositivos
+
+1. **[[O que é IoT]]**  
+2. **[[Arquitetura de 3 Camadas em IoT]]**  
+   - [[Camada de Dispositivo]] → sensores & atuadores  
+   - [[Camada de Gateway]] → pré-processamento, segurança  
+   - [[Camada de Nuvem]] → armazenamento, análise  
+3. **[[Placas e Módulos Básicos]]**  
+   - [[Arduino Uno]], [[Arduino Mega]], [[ESP8266]], [[ESP32]]  
+   - [[Raspberry Pi Zero]], [[Raspberry Pi 4]]  
+   - [[BeagleBone Black]], [[Particle Photon]]  
+4. **[[Sensores e Atuadores]]**  
+   - [[Sensores de Temperatura]]: DHT11, DHT22, DS18B20  
+   - [[Sensores de Umidade]], [[Sensor de Luz (LDR)]]  
+   - [[Acelerômetro (MPU6050)]], [[Giroscópio]]  
+   - [[Relé]], [[Motores DC]], [[Servos]], [[LEDs inteligentes]]  
+5. **[[Protocolos de Comunicação Básicos]]**  
+   - [[Wi‑Fi]]: configuração, power saving modes  
+   - [[Bluetooth Low Energy (BLE)]]: GATT, perfis  
+   - [[Zigbee]] e [[Thread]] (rede mesh)  
+   - [[LoRa]] / [[LoRaWAN]] (long-range, low-power)
 
 ---
 
-## 🔸 Domínio Intermediário
-- [[Redes de sensores e protocolos sem fio]] ([[ZigBee]], [[BLE]], [[LoRa]])
-- [[Envio de dados para a nuvem]] ([[HTTP]], [[MQTT]], [[REST APIs]])
-- [[Criação de dashboards e visualizações em tempo real]]
-- [[Atualizações OTA (Over The Air)]]
-- [[Otimização de consumo de energia]]
-- [[Segurança básica: autenticação e criptografia]]
-- [[Integração com bancos de dados e serviços web]]
+## 🔸 Domínio Intermediário — Conectividade e Processamento
+
+1. **[[Protocolos de Mensageria]]**  
+   - [[MQTT]]: tópicos, QoS, retenção, autenticação  
+   - [[CoAP]]: métodos RESTful, DTLS  
+   - [[AMQP]] e [[Kafka on IoT]]  
+2. **[[Edge Computing]]**  
+   - [[Conceito de Edge vs Fog]]  
+   - [[Gateways IoT]]: [[Raspberry Pi como Gateway]], [[NVIDIA Jetson]]  
+   - [[Open Horizon]], [[KubeEdge]]  
+3. **[[Sistemas Operacionais Embarcados]]**  
+   - [[FreeRTOS]]: tasks, queues, timers  
+   - [[Zephyr Project]]: subsistemas, segurança  
+   - [[Mbed OS]], [[RIOT OS]]  
+4. **[[Plataformas IoT em Nuvem]]**  
+   - [[AWS IoT Core]]: regras, shadows, Greengrass  
+   - [[Azure IoT Hub]] e [[Azure IoT Edge]]  
+   - [[Google Cloud IoT Core]] e [[Cloud Functions]]  
+   - [[IBM Watson IoT]] e [[ThingSpeak]]  
+5. **[[Banco de Dados para IoT]]**  
+   - [[Time Series DB]]: [[InfluxDB]], [[TimescaleDB]]  
+   - [[NoSQL]]: [[MongoDB Atlas]], [[DynamoDB]]  
+   - [[Stream Processing]]: [[Apache Kafka]], [[AWS Kinesis]]  
+   - [[Grafana]] para visualização de séries temporais
 
 ---
 
-## 🔺 Domínio Avançado
-- [[Arquiteturas escaláveis para milhares de dispositivos]]
-- [[Gateways, bridges e arquiteturas Edge vs Cloud]]
-- [[Segurança em IoT]] ([[TLS]], autenticação mútua, provisionamento seguro)
-- [[Protocolos industriais]] ([[Modbus]], [[OPC-UA]])
-- [[Computação de borda (Edge Computing)]]
-- [[Interoperabilidade entre dispositivos heterogêneos]]
-- [[Projetos com certificação e confiabilidade crítica]] (automotivo, saúde, indústria 4.0)
+## 🔺 Domínio Avançado — Escalabilidade, Segurança e IA no Edge
+
+1. **[[Arquitetura de Microsserviços para IoT]]**  
+   - [[Domain-Driven Design]] e bounded contexts  
+   - [[Service Mesh]]: Istio, Linkerd  
+   - [[API Gateway]]: Kong, Ambassador  
+2. **[[Message Brokers em Escala]]**  
+   - [[EMQX]]: clustering, plugins  
+   - [[Apache Kafka]] em cluster  
+   - [[RabbitMQ]] com MQTT plugin  
+3. **[[Segurança Avançada em IoT]]**  
+   - [[Mutual TLS (mTLS)]]  
+   - [[PKI]]: certificados X.509, AC  
+   - [[TPM]] e [[Secure Element]]  
+   - [[OWASP IoT Top Ten]]  
+4. **[[Over‑the‑Air (OTA) Updates]]**  
+   - [[Design de firmware OTA]]  
+   - [[Mecanismos de rollback]]  
+   - [[Mender]] e [[Balena]]  
+5. **[[TinyML e IA no Edge]]**  
+   - [[TensorFlow Lite]] e quantização  
+   - [[Edge Impulse]]: coleta de dados e deployment  
+   - [[MicroTVM]] e otimização de modelos  
+6. **[[Digital Twins]]**  
+   - [[Modelagem de gêmeos digitais]]  
+   - [[DT em simulação de fábrica]]  
+   - [[Integration com CAD/BIM]]  
+
+---
+
+## 🌐 Tendências e Tecnologias Emergentes
+
+- **[[5G e NB‑IoT]]**: slicing, URLLC  
+- **[[Matter (Connectivity Standard)]]**  
+- **[[Sigfox]]** e [[LoRaWAN]]  
+- **[[Industrial IoT (IIoT)]]**: [[OPC UA]], [[Profinet]]  
+- **[[Mesh Networking]]**: Thread, Zigbee, Bluetooth Mesh  
+- **[[Sustainability e Green IoT]]**: energy harvesting, low-power design  
+- **[[Quantum IoT]]** (futuro): segurança quântica, sensores quânticos
+
 
 ---
 

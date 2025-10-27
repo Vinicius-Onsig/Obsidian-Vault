@@ -63,36 +63,82 @@ Segurança da Informação é a área que visa proteger os ativos digitais e dad
 
 ---
 
-## 🔹 Domínio Básico
-- [[Princípios da segurança: confidencialidade, integridade, disponibilidade (CIA)]]
-- [[Noções de redes seguras (firewalls, VPN)]]
-- [[Senhas fortes, autenticação de dois fatores (2FA)]]
-- [[OWASP Top 10 (principais falhas em aplicações web)]]
-- [[Práticas seguras em sistemas e aplicações]]
-- [[Noções básicas de criptografia (hash, chave simétrica/assimétrica)]]
+## 🔹 Domínio Básico — Fundamentos e Conceitos Essenciais
+
+1. **[[Introdução à Segurança da Informação]]**  
+2. **[[Triade CIA]]**: [[Confidencialidade]], [[Integridade]], [[Disponibilidade]]  
+3. **[[Ameaças e Vulnerabilidades]]**  
+   - [[Tipos de Ameaças]]: malware, phishing, insider  
+   - [[Vulnerabilidades Comuns]]: injeção de SQL, XSS, CSRF  
+4. **[[Criptografia Básica]]**  
+   - [[Criptografia Simétrica]]: AES, DES  
+   - [[Criptografia Assimétrica]]: RSA, ECC  
+   - [[Hashes]]: MD5, SHA‑2, SHA‑3  
+5. **[[Controles de Acesso]]**  
+   - [[Autenticação]] (MFA, senhas, OTP)  
+   - [[Autorização]]: [[RBAC]], [[ABAC]]  
+   - [[Controle de Identidade]]: AAA (Authentication, Authorization, Accounting)
 
 ---
 
-## 🔸 Domínio Intermediário
-- [[Ataques comuns: SQL Injection, XSS, CSRF, brute force, phishing]]
-- [[Ferramentas de escaneamento e análise (Nmap, ZAP, Wireshark)]]
-- [[Segurança de APIs e autenticação JWT]]
-- [[Criação de políticas de segurança e compliance]]
-- [[DevSecOps: segurança no pipeline de CI/CD]]
-- [[Arquitetura segura em nuvem (IAM, least privilege, audit logging)]]
-- [[Backup seguro e recuperação de desastres]]
+## 🔸 Domínio Intermediário — Ferramentas, Processos e Padrões
+
+1. **[[Gerenciamento de Riscos]]**  
+   - [[Análise de Riscos]]: qualitativa vs quantitativa  
+   - [[ISO/IEC 27005]], [[NIST SP 800‑30]]  
+   - [[Matriz de Riscos]]  
+2. **[[Frameworks e Normas]]**  
+   - [[ISO/IEC 27001]] e [[27002]]  
+   - [[NIST Cybersecurity Framework]]  
+   - [[PCI‑DSS]], [[GDPR]], [[LGPD]]  
+3. **[[Segurança em Redes]]**  
+   - [[Firewalls]]: estados, NAT, DMZ  
+   - [[IDS/IPS]]: Snort, Suricata  
+   - [[VPN]]: IPsec, SSL/TLS VPN  
+4. **[[Testes de Segurança]]**  
+   - [[Pentest]] (black/white/gray box)  
+   - [[Vulnerability Assessment]]  
+   - Ferramentas: [[Nmap]], [[OpenVAS]], [[Burp Suite]]  
+5. **[[Gestão de Incidentes]]**  
+   - [[Plano de Resposta a Incidentes]]  
+   - [[CSIRT/CERT]]  
+   - [[Análise Forense]]: coleta de logs, cadeia de custódia
 
 ---
 
-## 🔺 Domínio Avançado
-- [[Exploração e análise de vulnerabilidades (CVE, CVSS)]]
-- [[Hardening de sistemas e containers]]
-- [[Threat modeling e análise de risco]]
-- [[Detecção e resposta a incidentes (SIEM, EDR)]]
-- [[Engenharia reversa e análise de malware]]
-- [[Pentest avançado (caixas negras/brancas, pivoting, fuzzing)]]
-- [[Criptografia avançada (PKI, certificados, assinatura digital)]]
-- [[Políticas de GRC e normas (LGPD, ISO 27001, NIST)]]
+## 🔺 Domínio Avançado — Arquitetura Segura, MLOps e Threat Intelligence
+
+1. **[[Segurança de Aplicações]]**  
+   - [[Secure SDLC]] e [[DevSecOps]]  
+   - [[OWASP Top 10]] e [[SANS Top 25]]  
+   - Testes: [[SAST]], [[DAST]], [[IAST]]  
+2. **[[Criptografia Avançada e PKI]]**  
+   - [[Infraestrutura de Chaves Públicas (PKI)]]  
+   - [[Certificados Digitais]] e [[OCSP]]  
+   - [[Criptografia Pós‑Quântica]]  
+3. **[[Threat Intelligence]]**  
+   - [[Open Source Intelligence (OSINT)]]  
+   - [[TTPs]] (MITRE ATT&CK)  
+   - Plataformas: [[MISP]], [[AlienVault OTX]]  
+4. **[[Segurança em Nuvem]]**  
+   - [[CSPM]] (Cloud Security Posture Management)  
+   - [[IAM Avançado]] e políticas de menor privilégio  
+   - [[CASB]] (Cloud Access Security Broker)  
+5. **[[Automação e Orquestração]]**  
+   - [[SOAR]] (Security Orchestration, Automation & Response)  
+   - Ferramentas: [[TheHive]], [[Cortex]], [[Phantom]]
+
+---
+
+## 🌐 Tendências e Tecnologias Emergentes
+
+- **[[Zero Trust Architecture]]**  
+- **[[SASE]]** (Secure Access Service Edge)  
+- **[[XDR]]** (Extended Detection and Response)  
+- **[[Confidential Computing]]**  
+- **[[Inteligência Artificial em Segurança]]**: detecção de anomalias, resposta automatizada  
+- **[[Criptografia Homomórfica]]** e [[Multi‑Party Computation]]
+
 
 ---
 

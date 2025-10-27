@@ -84,36 +84,85 @@ Linguagens:
 
 ---
 
-## 🔹 Domínio Básico
-- [[O que é um sistema operacional]]
-- [[Funções principais]]: [[gerenciamento de processos]], [[memória e arquivos]]
-- [[Conceitos de processo]], [[thread]] e [[multitarefa]]
-- [[Introdução ao terminal]] e [[shell scripting]]
-- [[Comandos básicos do Linux]]
-- [[Hierarquia de diretórios em Unix/Linux]]
-- [[Permissões de arquivos e usuários]]
+## 🔹 Domínio Básico — Conceitos e Componentes Principais
+
+1. **[[O que é um Sistema Operacional]]**  
+2. **[[Funções Básicas de um SO]]**  
+   - [[Gerenciamento de Processos]]  
+   - [[Gerenciamento de Memória]]  
+   - [[Gerenciamento de Arquivos]]  
+   - [[Gerenciamento de I/O]]  
+3. **[[Modelos de Escalonamento de Processos]]**  
+   - [[Escalonamento Preemptivo vs Não‑Preemptivo]]  
+   - [[Algoritmos FCFS, SJF, Round Robin]]  
+4. **[[Conceitos de Memória]]**  
+   - [[Memória Contígua vs Não‑Contígua]]  
+   - [[Particionamento Fixo vs Particionamento Dinâmico]]  
+   - [[Swapping]]  
+5. **[[Sistemas de Arquivos]]**  
+   - [[Hierarquia e Metadados]]  
+   - [[Alocação Contígua, Encadeada e Indexada]]  
+   - [[Journaling]]  
 
 ---
 
-## 🔸 Domínio Intermediário
-- [[Sistemas de arquivos]] ([[ext4]], [[NTFS]], [[FAT]])
-- [[Gerenciamento de memória]] ([[heap]], [[stack]], [[paginação]], [[swap]])
-- [[Escalonamento de processos]] e [[threads]]
-- [[Sistemas de entrada/saída (I/O)]]
-- [[Interrupções e chamadas de sistema]] ([[syscalls]])
-- Conceitos de [[concorrência e sincronização]] ([[mutexes]], [[semáforos]])
-- [[Virtualização básica e contêineres]] ([[Docker]], [[LXC]])
+## 🔸 Domínio Intermediário — Mecanismos e Políticas
+
+1. **[[Gerenciamento de Processos Avançado]]**  
+   - [[Estados de Processo e PCB]]  
+   - [[IPC (Comunicação entre Processos)]]: Pipes, Sockets, Shared Memory  
+   - [[Threads vs Processos]]  
+2. **[[Gerenciamento de Memória Virtual]]**  
+   - [[Paging]] e [[Segmentation]]  
+   - [[TLB (Translation Lookaside Buffer)]]  
+   - [[Page Replacement Algorithms]]: FIFO, LRU, Clock  
+3. **[[Sistemas de Arquivos Modernos]]**  
+   - [[EXT4, XFS, Btrfs]]  
+   - [[Copy‑on‑Write (CoW)]]  
+   - [[Montagem e Cache de Metadados]]  
+4. **[[I/O e Drivers]]**  
+   - [[Barramentos e Controladores]]  
+   - [[Drivers de Dispositivo]]  
+   - [[DMA (Direct Memory Access)]]  
+5. **[[Segurança e Permissões]]**  
+   - [[Modelo de Permissões UNIX]] (rwx, sticky bit)  
+   - [[ACLs e SELinux/AppArmor]]  
+   - [[Isolamento via Namespaces e Cgroups]]  
 
 ---
 
-## 🔺 Domínio Avançado
-- Desenvolvimento e customização de kernels (Linux Kernel, por exemplo)
-- [[Escrita de drivers de dispositivos]]
-- [[Sistemas operacionais embarcados]]
-- [[Sistemas distribuídos e paralelos]]
-- [[Segurança em sistemas operacionais]]
-- [[Otimização e profiling de sistemas]]
-- [[Desenvolvimento de sistemas operacionais do zero]] (e.g., projeto hobby com [[Bare Metal]] ou [[OSDev]])
+## 🔺 Domínio Avançado — Concepções e Tópicos Especiais
+
+1. **[[Escalonamento em Sistemas Multiprocessados]]**  
+   - [[Afinidade de CPU]]  
+   - [[Escalonamento de Threads em SMP/NUMA]]  
+   - [[Load Balancing]]  
+2. **[[Sincronização e Concorrência]]**  
+   - [[Locks, Semáforos, Monitores]]  
+   - [[Wait-Free e Lock-Free Data Structures]]  
+   - [[Barreiras e Read–Write Locks]]  
+3. **[[Virtualização e Containers]]**  
+   - [[Hypervisors Tipo 1 vs Tipo 2]]  
+   - [[KVM, Xen, VMware]]  
+   - [[Docker, LXC e Namespaces]]  
+4. **[[Sistemas de Arquivos Distribuídos]]**  
+   - [[NFS, SMB/CIFS]]  
+   - [[Ceph, GlusterFS]]  
+   - [[Erasure Coding e Replicação]]  
+5. **[[Tolerância a Falhas e Alta Disponibilidade]]**  
+   - [[Checkpoint/Restart]]  
+   - [[Live Migration]]  
+   - [[Cluster de Alta Disponibilidade]]  
+
+---
+
+## 🌐 Tendências e Tecnologias Emergentes
+
+- **[[Unikernels]]** e kernels especializados  
+- **[[eBPF]]** para observabilidade e segurança  
+- **[[Microkernels vs Monolíticos]] revisitado  
+- **[[Serverless OS]]** e Function-as-a-Service  
+- **[[OS for Edge Computing]]** e IoT embarcado 
 
 ---
 

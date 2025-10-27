@@ -87,39 +87,85 @@ A área de Redes de Computadores estuda a comunicação entre dispositivos e sis
 
 ---
 
-## 🔹 Domínio Básico
-- O que é uma rede de computadores
-- [[Tipos de redes]] ([[LAN]], [[WAN]], [[MAN]], [[PAN]])
-- [[Endereçamento IP]] ([[IPv4]]/[[IPv6]])
-- [Modelo OSI] e [[Modelo TCP/IP]]
-- [[Protocolos básicos de redes]] ([[TCP]], [[UDP]], [[HTTP]], [[FTP]])
-- [[DNS]], [[DHCP]], [[NAT]]
-- [[Sub-redes e máscaras de rede]]
-- [[Comandos básicos de diagnóstico]] (`ping`, `ipconfig`, `traceroute`, `nslookup`)
+
+## 🔹 Domínio Básico — Fundamentos e Modelos
+
+1. **[[Introdução a Redes de Computadores]]**  
+2. **[[Modelos de Referência OSI e TCP/IP]]**  
+   - [[Camada Física (OSI)]] vs [[Camada Enlace (OSI)]]  
+   - [[Camada de Rede (OSI)]] e [[Camada de Transporte (OSI)]]  
+   - [[Camada de Sessão]], [[Apresentação]] e [[Aplicação (OSI)]]  
+   - [[Modelo TCP/IP]]: [[Link]], [[Internet]], [[Transporte]], [[Aplicação]]  
+3. **[[Meios Físicos de Transmissão]]**  
+   - [[Cabo de par trançado (UTP/STP)]]  
+   - [[Fibra óptica]]  
+   - [[Wireless (Wi‑Fi, RF)]]  
+4. **[[Endereçamento e Encapsulamento]]**  
+   - [[Endereçamento MAC]]  
+   - [[Endereçamento IP (IPv4 vs IPv6)]]  
+   - [[Encapsulamento de Quadros e Pacotes]]  
+5. **[[Comutação e Domínios de Colisão]]**  
+   - [[Hub vs Switch vs Bridge]]  
+   - [[Domínio de Colisão]] e [[Domínio de Broadcast]]
 
 ---
 
-## 🔸 Domínio Intermediário
-- [[Roteamento estático e dinâmico]]
-- [[Protocolos de roteamento]] ([[RIP]], [[OSPF]], [[BGP]])
-- [[VLANs e segmentação de rede]]
-- [[VPNs e túneis]] ([[OpenVPN]], [[IPSec]])
-- [[Firewall e NAT avançado]]
-- [[Configuração de switches e roteadores]] ([[Cisco]], [[MikroTik]])
-- [[Análise de tráfego com Wireshark]]
-- [[Segurança básica em redes]] ([[WPA]], [[IDS/IPS]])
+## 🔸 Domínio Intermediário — Protocolos e Serviços
+
+1. **[[Protocolos de Controle de Enlace]]**  
+   - [[ARP]] e [[RARP]]  
+   - [[Ethernet (IEEE 802.3)]]  
+   - [[PPP]] e [[HDLC]]  
+2. **[[Roteamento e Switching]]**  
+   - [[Roteadores]] vs [[Switches de Camada 3]]  
+   - Protocolos de roteamento estático vs dinâmico  
+   - [[RIP]], [[OSPF]], [[EIGRP]], [[BGP]]  
+3. **[[Protocolos de Transporte]]**  
+   - [[UDP]]: características e uso  
+   - [[TCP]]: handshake, controle de congestionamento, janelas  
+   - [[QUIC]] (HTTP/3)  
+4. **[[Serviços de Infraestrutura]]**  
+   - [[DHCP]]: atribuição dinâmica de endereços  
+   - [[DNS]]: resolução de nomes  
+   - [[NTP]]: sincronização de relógio  
+5. **[[Segurança em Redes]]**  
+   - [[ACLs]] em roteadores e firewalls  
+   - [[VPN]]: [[IPsec]], [[SSL/TLS VPN]]  
+   - [[IDS/IPS]] (Snort, Suricata)
 
 ---
 
-## 🔺 Domínio Avançado
-- [[Arquitetura de redes corporativas e data centers]]
-- [[Redundância e alta disponibilidade]] ([[HSRP]], [[VRRP]], [[STP]])
-- [[Qualidade de Serviço]] ([[QoS]])
-- [[IPv6 avançado]]
-- [[Automatização de redes]] ([[Ansible]], [[Python]] scripts)
-- [[Segurança em redes corporativas]] ([[firewalls]], [[ACL]]s, [[VPN]]s seguras)
-- [[Redes definidas por software]] ([[SDN]])
-- [[Implementação e troubleshooting de protocolos de borda]] ([[BGP]], [[MPLS]])
+## 🔺 Domínio Avançado — Arquiteturas, Performance e Nuvem
+
+1. **[[Arquiteturas de Data Center e Cloud Networking]]**  
+   - [[Topologias spine‑leaf]]  
+   - [[SDN]] (Software‑Defined Networking) com [[OpenFlow]]  
+   - [[NFV]] (Network Functions Virtualization)  
+2. **[[Quality of Service (QoS)]]**  
+   - [[Classificação e Marcação (DiffServ)]]  
+   - [[Filas e Políticas de Enfileiramento]]  
+   - [[Controle de Largura de Banda (shaping/policing)]]  
+3. **[[Redes Definidas por Software (SDN) e Orquestração]]**  
+   - Controladores: [[ONOS]], [[OpenDaylight]]  
+   - [[Ansible]] e [[Terraform]] para rede como código  
+4. **[[Monitoramento e Observabilidade]]**  
+   - [[SNMP]] e [[NetFlow/sFlow]]  
+   - [[Telemetry gRPC]] e [[OpenTelemetry]]  
+   - Ferramentas: [[Nagios]], [[Zabbix]], [[Prometheus + Grafana]]  
+5. **[[Redes de Alta Performance e Transporte Especializado]]**  
+   - [[RDMA]] sobre Converged Ethernet (RoCE)  
+   - [[InfiniBand]]  
+   - [[Time‑Sensitive Networking (TSN)]]
+
+---
+
+## 🌐 Tendências e Tecnologias Emergentes
+
+- **[[5G e Redes Móveis de Próxima Geração]]** (NSA/SA, URLLC)  
+- **[[Edge Computing e MEC]]** (Multi-access Edge Computing)  
+- **[[Internet of Things (IoT) Networking]]** (LoRaWAN, NB‑IoT)  
+- **[[Network Slicing]]** em redes 5G  
+- **[[Zero‑Trust Networking]]** e [[Secure Access Service Edge (SASE)]]  
 
 ---
 
